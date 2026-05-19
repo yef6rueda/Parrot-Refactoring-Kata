@@ -6,7 +6,6 @@ public class NorwegianBlueParrot extends Parrot {
     private final boolean isNailed;
 
     public NorwegianBlueParrot(int numberOfCoconuts, double voltage, boolean isNailed) {
-        super(ParrotTypeEnum.NORWEGIAN_BLUE, numberOfCoconuts, voltage, isNailed);
         this.voltage = voltage;
         this.isNailed = isNailed;
     }
