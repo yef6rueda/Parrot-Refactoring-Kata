@@ -31,19 +31,19 @@ class ParrotTest {
 
     @Test
     void getSpeedNorwegianBlueParrot_nailed() {
-        Parrot parrot = new Parrot(ParrotTypeEnum.NORWEGIAN_BLUE, 0, 1.5, true);
+        Parrot parrot = new NorwegianBlueParrot(0, 1.5, true);
         assertEquals(0.0, parrot.getSpeed(), 0.0);
     }
 
     @Test
     void getSpeedNorwegianBlueParrot_not_nailed() {
-        Parrot parrot = new Parrot(ParrotTypeEnum.NORWEGIAN_BLUE, 0, 1.5, false);
+        Parrot parrot = new NorwegianBlueParrot(0, 1.5, false);
         assertEquals(18.0, parrot.getSpeed(), 0.0);
     }
 
     @Test
     void getSpeedNorwegianBlueParrot_not_nailed_high_voltage() {
-        Parrot parrot = new Parrot(ParrotTypeEnum.NORWEGIAN_BLUE, 0, 4, false);
+        Parrot parrot = new NorwegianBlueParrot(0, 4, false);
         assertEquals(24.0, parrot.getSpeed(), 0.0);
     }
 
@@ -60,13 +60,13 @@ class ParrotTest {
     }
     @Test
     void getCryOfNorwegianBlueHighVoltage() {
-        Parrot parrot = new Parrot(ParrotTypeEnum.NORWEGIAN_BLUE, 0, 4, false);
+        Parrot parrot = new NorwegianBlueParrot(0, 4, false);
         assertEquals("Bzzzzzz", parrot.getCry());
     }
 
     @Test
     void getCryOfNorwegianBlueNoVoltage() {
-        Parrot parrot = new Parrot(ParrotTypeEnum.NORWEGIAN_BLUE, 0, 0, false);
+        Parrot parrot = new NorwegianBlueParrot(0, 0, false);
         assertEquals("...", parrot.getCry());
     }
 }
